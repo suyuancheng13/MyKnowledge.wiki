@@ -2,13 +2,13 @@
 
 # 知识总结
 
-## [一、计算机基础原理](https://github.com/suyuancheng13/MyKnowledge/wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80%E5%8E%9F%E7%90%86)
+## [一、计算机基础原理](https://github.com/suyuancheng13/MyKnowledge/wiki/%E4%B8%80%E3%80%81%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80%E5%8E%9F%E7%90%86)
 
 ### 1.1、组成原理
 
 ### 1.2、OpenGL
 
-## [二、编程基础知识](https://github.com/suyuancheng13/MyKnowledge/wiki/%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86)
+## [二、编程基础知识](https://github.com/suyuancheng13/MyKnowledge/wiki/%E4%BA%8C%E3%80%81%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86)
 
 ### 2.1、编程语言
 
@@ -48,7 +48,7 @@
 
 
 
-## [三、架构](https://github.com/suyuancheng13/MyKnowledge/wiki/%E6%9E%B6%E6%9E%84)
+## [三、架构](https://github.com/suyuancheng13/MyKnowledge/wiki/%E4%B8%89%E3%80%81%E6%9E%B6%E6%9E%84)
 
 ### 3.1、设计模式
 
