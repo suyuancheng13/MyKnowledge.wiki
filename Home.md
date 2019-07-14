@@ -2,13 +2,13 @@
 
 # 知识总结
 
-## 一、计算机基础原理
+## [一、计算机基础原理](https://github.com/suyuancheng13/MyKnowledge/wiki/%E8%AE%A1%E7%AE%97%E6%9C%BA%E5%9F%BA%E7%A1%80%E5%8E%9F%E7%90%86)
 
 ### 1.1、组成原理
 
 ### 1.2、OpenGL
 
-## 二、编程基础知识
+## [二、编程基础知识](https://github.com/suyuancheng13/MyKnowledge/wiki/%E7%BC%96%E7%A8%8B%E5%9F%BA%E7%A1%80%E7%9F%A5%E8%AF%86)
 
 ### 2.1、编程语言
 
@@ -28,28 +28,14 @@
 
 #### 2.2.1、iOS
 
-+ runloop
-+ KVO
-+ 离屏渲染
-+ 面向切面
 
 #### 2.2.2、Android
 
 #### 2.2.3、Unity
 
-+ 内存管理模型
-+ draw call
-+ shader
-+ 图集
 
 #### 2.2.4、Linux
 
-+ nginx
-+ mockserver 模拟接口返回
-+ 抓包--Tcpdump + wireshark     
-linux开发中网络连接是非常重要的一部分，特别是与其它服务器交互时，为了证明是哪方服务器的问题最常用的方法不是抓包：
-  - 通过Tcpdump `tcpdump -Xnlps0 -i any tcp and port 10040 -w tcp.cap`
-  - 将上一步的抓包文件用wireshark打开，可以跟踪每一请求的上下流一个完整的过程，也可以将发送/接收包的内容解开
 
 ### 2.3、网络编程
 
@@ -62,7 +48,7 @@ linux开发中网络连接是非常重要的一部分，特别是与其它服务
 
 
 
-## 三、架构
+## [三、架构](https://github.com/suyuancheng13/MyKnowledge/wiki/%E6%9E%B6%E6%9E%84)
 
 ### 3.1、设计模式
 
@@ -72,16 +58,13 @@ linux开发中网络连接是非常重要的一部分，特别是与其它服务
 
 ### 3.4、动态加载
 
-+ dlopen,dlsym
-+ lua热更新
-+ JSPatch
 
 
-## 四、人工智能
+## [四、人工智能](https://github.com/suyuancheng13/MyKnowledge/wiki/%E5%9B%9B%E3%80%81%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD)
 
-## 五、算法
+## [五、算法](https://github.com/suyuancheng13/MyKnowledge/wiki/%E4%BA%94%E3%80%81%E7%AE%97%E6%B3%95)
 
-## 六、红尘
+## [六、红尘](https://github.com/suyuancheng13/MyKnowledge/wiki/%E5%85%AD%E3%80%81%E7%BA%A2%E5%B0%98)
 
 ### 6.1、为人
 
